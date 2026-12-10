@@ -1,0 +1,5 @@
+optimizer,proposer,run,seed,train_acc,test_acc,opt_time_s,task_calls,proposer_calls,smoke,error
+none,-,0,1000,66.67,67.76,0,0,0,False,
+bootstrap_rs,-,0,1000,79.17,71.04,9206,17246,0,False,
+bootstrap_rs,-,1,1001,70.0,59.56,10179,17743,0,False,
+bootstrap_rs,-,2,1002,74.17,62.3,9983,17614,0,False,

@@ -1,0 +1,17 @@
+optimizer,proposer,run,seed,train_acc,test_acc,opt_time_s,task_calls,proposer_calls,smoke,error,gpu
+none,-,0,1000,74.17,59.02,0,0,0,False,,NVIDIA A100-SXM4-40GB
+mipro_0shot,llama_self,0,1000,74.17,59.02,2222,16278,0,False,,NVIDIA A100-SXM4-40GB
+mipro_0shot,luna,0,1000,74.17,59.02,2503,15907,371,False,,NVIDIA A100-SXM4-40GB
+mipro,llama_self,0,1000,74.17,59.02,1785,16683,0,False,,NVIDIA A100-SXM4-40GB
+mipro,luna,0,1000,76.67,65.57,1654,16488,191,False,,NVIDIA A100-SXM4-40GB
+mipro_0shot,llama_self,1,1001,74.17,59.02,2260,16228,0,False,,NVIDIA A100-SXM4-40GB
+mipro_0shot,luna,1,1001,80.0,65.57,2436,15716,369,False,,NVIDIA A100-SXM4-40GB
+mipro,llama_self,1,1001,74.17,59.02,1686,16561,0,False,,NVIDIA A100-SXM4-40GB
+mipro,luna,1,1001,74.17,59.02,1679,16548,189,False,,NVIDIA A100-SXM4-40GB
+mipro_0shot,llama_self,2,1002,74.17,59.02,2196,16209,0,False,,NVIDIA A100-SXM4-40GB
+mipro_0shot,luna,2,1002,77.5,61.2,2395,15785,371,False,,NVIDIA A100-SXM4-40GB
+mipro,llama_self,2,1002,74.17,59.02,1735,17039,0,False,,NVIDIA A100-SXM4-40GB
+mipro,luna,2,1002,74.17,59.02,1577,16308,191,False,,NVIDIA A100-SXM4-40GB
+none_noise,-,0,0,66.67,60.11,0,,,False,,NVIDIA A100-SXM4-40GB
+none_noise,-,1,0,66.67,63.39,0,,,False,,NVIDIA A100-SXM4-40GB
+none_noise,-,2,0,70.0,63.39,0,,,False,,NVIDIA A100-SXM4-40GB

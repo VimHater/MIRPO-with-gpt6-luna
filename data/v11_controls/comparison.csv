@@ -1,0 +1,3 @@
+optimizer,proposer,test_mean,test_std,train_mean,runs,opt_min,proposer_calls,paper_table2_gpt35
+none,-,67.76,,66.67,1,0.0,0.0,26.8
+bootstrap_rs,-,64.3,5.995631743194382,74.44666666666667,3,163.15555555555557,0.0,79.2

@@ -1,0 +1,609 @@
+{
+  "classify[0].predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "age": "61",
+        "sex": "male",
+        "cp": "typical angina",
+        "trestbps": "134",
+        "chol": "234",
+        "fbs": "false",
+        "restecg": "normal",
+        "thalach": "145",
+        "exang": "no",
+        "oldpeak": "2.6",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "Build a model using the input data to predict the presence of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "67",
+        "sex": "male",
+        "cp": "asymptomatic",
+        "trestbps": "100",
+        "chol": "299",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "125",
+        "exang": "yes",
+        "oldpeak": "0.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "Use a machine learning model trained on the Cleveland Heart Disease dataset to predict the presence of heart disease, considering the patient's age, sex, chest pain type, resting blood pressure, serum cholestoral, fasting blood sugar, resting electrocardiographic results, maximum heart rate achieved, exercise induced angina, ST depression induced by exercise relative to rest, the slope of the peak exercise ST segment, the number of major vessels colored by flourosopy, and thalassemia.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "65",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "150",
+        "chol": "225",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "114",
+        "exang": "no",
+        "oldpeak": "1.0",
+        "slope": "flat",
+        "ca": "3",
+        "thal": "reversible defect",
+        "reasoning": "Based on the patient's information, a thorough analysis of the risk factors and medical history will be conducted to determine the likelihood of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "56",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "134",
+        "chol": "409",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "150",
+        "exang": "yes",
+        "oldpeak": "1.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "reversible defect",
+        "reasoning": "Based on the patient's information, I will analyze the factors that are associated with heart disease to determine the likelihood of heart disease in this patient.",
+        "answer": "yes"
+      }
+    ],
+    "signature": {
+      "instructions": "Given patient information, predict the presence of heart disease.",
+      "fields": [
+        {
+          "prefix": "Age:",
+          "description": "Age in years"
+        },
+        {
+          "prefix": "Sex:",
+          "description": "Sex (male or female)"
+        },
+        {
+          "prefix": "Cp:",
+          "description": "Chest pain type (typical angina, atypical angina, non-anginal pain, asymptomatic)"
+        },
+        {
+          "prefix": "Trestbps:",
+          "description": "Resting blood pressure (in mm Hg on admission to the hospital)"
+        },
+        {
+          "prefix": "Chol:",
+          "description": "Serum cholestoral in mg/dl"
+        },
+        {
+          "prefix": "Fbs:",
+          "description": "Fasting blood sugar > 120 mg/dl (true or false)"
+        },
+        {
+          "prefix": "Restecg:",
+          "description": "Resting electrocardiographic results (normal, ST-T wave abnormality, left ventricular hypertrophy)"
+        },
+        {
+          "prefix": "Thalach:",
+          "description": "Maximum heart rate achieved"
+        },
+        {
+          "prefix": "Exang:",
+          "description": "Exercise induced angina (yes or no)"
+        },
+        {
+          "prefix": "Oldpeak:",
+          "description": "ST depression induced by exercise relative to rest"
+        },
+        {
+          "prefix": "Slope:",
+          "description": "The slope of the peak exercise ST segment (upsloping, flat, downsloping)"
+        },
+        {
+          "prefix": "Ca:",
+          "description": "Number of major vessels (0-3) colored by flourosopy"
+        },
+        {
+          "prefix": "Thal:",
+          "description": "Thalassemia (normal, fixed defect, reversible defect)"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "A short plan for solving the task."
+        },
+        {
+          "prefix": "Answer:",
+          "description": "Does this patient have heart disease? Just yes or no."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "classify[1].predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "age": "61",
+        "sex": "male",
+        "cp": "typical angina",
+        "trestbps": "134",
+        "chol": "234",
+        "fbs": "false",
+        "restecg": "normal",
+        "thalach": "145",
+        "exang": "no",
+        "oldpeak": "2.6",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "Based on the patient's characteristics, analyze the input data to predict the presence of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "67",
+        "sex": "male",
+        "cp": "asymptomatic",
+        "trestbps": "100",
+        "chol": "299",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "125",
+        "exang": "yes",
+        "oldpeak": "0.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "Use the patient's information to predict the presence of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "65",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "150",
+        "chol": "225",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "114",
+        "exang": "no",
+        "oldpeak": "1.0",
+        "slope": "flat",
+        "ca": "3",
+        "thal": "reversible defect",
+        "reasoning": "Based on the patient's age, sex, chest pain type, resting blood pressure, cholesterol levels, rest ECG results, maximum heart rate, and number of major vessels colored by fluoroscopy, we will analyze the data to predict the presence of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "56",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "134",
+        "chol": "409",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "150",
+        "exang": "yes",
+        "oldpeak": "1.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "reversible defect",
+        "reasoning": "Analyze patient data to predict heart disease based on input parameters.",
+        "answer": "yes"
+      }
+    ],
+    "signature": {
+      "instructions": "Given patient information, predict the presence of heart disease.",
+      "fields": [
+        {
+          "prefix": "Age:",
+          "description": "Age in years"
+        },
+        {
+          "prefix": "Sex:",
+          "description": "Sex (male or female)"
+        },
+        {
+          "prefix": "Cp:",
+          "description": "Chest pain type (typical angina, atypical angina, non-anginal pain, asymptomatic)"
+        },
+        {
+          "prefix": "Trestbps:",
+          "description": "Resting blood pressure (in mm Hg on admission to the hospital)"
+        },
+        {
+          "prefix": "Chol:",
+          "description": "Serum cholestoral in mg/dl"
+        },
+        {
+          "prefix": "Fbs:",
+          "description": "Fasting blood sugar > 120 mg/dl (true or false)"
+        },
+        {
+          "prefix": "Restecg:",
+          "description": "Resting electrocardiographic results (normal, ST-T wave abnormality, left ventricular hypertrophy)"
+        },
+        {
+          "prefix": "Thalach:",
+          "description": "Maximum heart rate achieved"
+        },
+        {
+          "prefix": "Exang:",
+          "description": "Exercise induced angina (yes or no)"
+        },
+        {
+          "prefix": "Oldpeak:",
+          "description": "ST depression induced by exercise relative to rest"
+        },
+        {
+          "prefix": "Slope:",
+          "description": "The slope of the peak exercise ST segment (upsloping, flat, downsloping)"
+        },
+        {
+          "prefix": "Ca:",
+          "description": "Number of major vessels (0-3) colored by flourosopy"
+        },
+        {
+          "prefix": "Thal:",
+          "description": "Thalassemia (normal, fixed defect, reversible defect)"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "A short plan for solving the task."
+        },
+        {
+          "prefix": "Answer:",
+          "description": "Does this patient have heart disease? Just yes or no."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "classify[2].predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "age": "61",
+        "sex": "male",
+        "cp": "typical angina",
+        "trestbps": "134",
+        "chol": "234",
+        "fbs": "false",
+        "restecg": "normal",
+        "thalach": "145",
+        "exang": "no",
+        "oldpeak": "2.6",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "The patient's age, chest pain type, and resting blood pressure indicate a high risk of heart disease. The heart rate and oldpeak value also suggest a high risk of heart disease. The patient has a history of typical angina, which is a strong indicator of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "67",
+        "sex": "male",
+        "cp": "asymptomatic",
+        "trestbps": "100",
+        "chol": "299",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "125",
+        "exang": "yes",
+        "oldpeak": "0.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "Based on the provided patient information, we will analyze the symptoms and medical test results to predict the presence of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "65",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "150",
+        "chol": "225",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "114",
+        "exang": "no",
+        "oldpeak": "1.0",
+        "slope": "flat",
+        "ca": "3",
+        "thal": "reversible defect",
+        "reasoning": "Predict heart disease using the input patient data.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "age": "56",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "134",
+        "chol": "409",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "150",
+        "exang": "yes",
+        "oldpeak": "1.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "reversible defect",
+        "reasoning": "Predict the presence of heart disease based on the patient's demographic and medical information.",
+        "answer": "yes"
+      }
+    ],
+    "signature": {
+      "instructions": "Given patient information, predict the presence of heart disease.",
+      "fields": [
+        {
+          "prefix": "Age:",
+          "description": "Age in years"
+        },
+        {
+          "prefix": "Sex:",
+          "description": "Sex (male or female)"
+        },
+        {
+          "prefix": "Cp:",
+          "description": "Chest pain type (typical angina, atypical angina, non-anginal pain, asymptomatic)"
+        },
+        {
+          "prefix": "Trestbps:",
+          "description": "Resting blood pressure (in mm Hg on admission to the hospital)"
+        },
+        {
+          "prefix": "Chol:",
+          "description": "Serum cholestoral in mg/dl"
+        },
+        {
+          "prefix": "Fbs:",
+          "description": "Fasting blood sugar > 120 mg/dl (true or false)"
+        },
+        {
+          "prefix": "Restecg:",
+          "description": "Resting electrocardiographic results (normal, ST-T wave abnormality, left ventricular hypertrophy)"
+        },
+        {
+          "prefix": "Thalach:",
+          "description": "Maximum heart rate achieved"
+        },
+        {
+          "prefix": "Exang:",
+          "description": "Exercise induced angina (yes or no)"
+        },
+        {
+          "prefix": "Oldpeak:",
+          "description": "ST depression induced by exercise relative to rest"
+        },
+        {
+          "prefix": "Slope:",
+          "description": "The slope of the peak exercise ST segment (upsloping, flat, downsloping)"
+        },
+        {
+          "prefix": "Ca:",
+          "description": "Number of major vessels (0-3) colored by flourosopy"
+        },
+        {
+          "prefix": "Thal:",
+          "description": "Thalassemia (normal, fixed defect, reversible defect)"
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "A short plan for solving the task."
+        },
+        {
+          "prefix": "Answer:",
+          "description": "Does this patient have heart disease? Just yes or no."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "vote.predict": {
+    "traces": [],
+    "train": [],
+    "demos": [
+      {
+        "augmented": true,
+        "context": [
+          "I'm a trainee doctor, trying to Build a model using the input data to predict the presence of heart disease. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to Based on the patient's characteristics, analyze the input data to predict the presence of heart disease. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to The patient's age, chest pain type, and resting blood pressure indicate a high risk of heart disease. The heart rate and oldpeak value also suggest a high risk of heart disease. The patient has a history of typical angina, which is a strong indicator of heart disease. Hence, my answer is yes."
+        ],
+        "age": "61",
+        "sex": "male",
+        "cp": "typical angina",
+        "trestbps": "134",
+        "chol": "234",
+        "fbs": "false",
+        "restecg": "normal",
+        "thalach": "145",
+        "exang": "no",
+        "oldpeak": "2.6",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "Based on the patient's characteristics, analyze the input data to predict the presence of heart disease. ",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "context": [
+          "I'm a trainee doctor, trying to Use a machine learning model trained on the Cleveland Heart Disease dataset to predict the presence of heart disease, considering the patient's age, sex, chest pain type, resting blood pressure, serum cholestoral, fasting blood sugar, resting electrocardiographic results, maximum heart rate achieved, exercise induced angina, ST depression induced by exercise relative to rest, the slope of the peak exercise ST segment, the number of major vessels colored by flourosopy, and thalassemia. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to Use the patient's information to predict the presence of heart disease. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to Based on the provided patient information, we will analyze the symptoms and medical test results to predict the presence of heart disease. Hence, my answer is yes."
+        ],
+        "age": "67",
+        "sex": "male",
+        "cp": "asymptomatic",
+        "trestbps": "100",
+        "chol": "299",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "125",
+        "exang": "yes",
+        "oldpeak": "0.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "normal",
+        "reasoning": "Critically assess the provided trainee opinions to determine the likelihood of heart disease in this patient.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "context": [
+          "I'm a trainee doctor, trying to Based on the patient's information, a thorough analysis of the risk factors and medical history will be conducted to determine the likelihood of heart disease. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to Based on the patient's age, sex, chest pain type, resting blood pressure, cholesterol levels, rest ECG results, maximum heart rate, and number of major vessels colored by fluoroscopy, we will analyze the data to predict the presence of heart disease. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to Predict heart disease using the input patient data. Hence, my answer is yes."
+        ],
+        "age": "65",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "150",
+        "chol": "225",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "114",
+        "exang": "no",
+        "oldpeak": "1.0",
+        "slope": "flat",
+        "ca": "3",
+        "thal": "reversible defect",
+        "reasoning": "Carefully assess the patient's age, sex, chest pain type, resting blood pressure, cholesterol levels, rest ECG results, maximum heart rate, and number of major vessels colored by fluoroscopy to determine the likelihood of heart disease.",
+        "answer": "yes"
+      },
+      {
+        "augmented": true,
+        "context": [
+          "I'm a trainee doctor, trying to Based on the patient's information, I will analyze the factors that are associated with heart disease to determine the likelihood of heart disease in this patient. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to Analyze patient data to predict heart disease based on input parameters. Hence, my answer is yes.",
+          "I'm a trainee doctor, trying to Predict the presence of heart disease based on the patient's demographic and medical information. Hence, my answer is yes."
+        ],
+        "age": "56",
+        "sex": "female",
+        "cp": "asymptomatic",
+        "trestbps": "134",
+        "chol": "409",
+        "fbs": "false",
+        "restecg": "left ventricular hypertrophy",
+        "thalach": "150",
+        "exang": "yes",
+        "oldpeak": "1.9",
+        "slope": "flat",
+        "ca": "2",
+        "thal": "reversible defect",
+        "reasoning": "The input parameters indicate that the patient is a 56-year-old female with asymptomatic chest pain, resting blood pressure of 134 mmHg, cholesterol level of 409 mg/dl, and a history of angina. The patient also has left ventricular hypertrophy and a reversible defect in the thalassemia test. Based on these factors, I will analyze the associations between these parameters and the likelihood of heart disease in this patient.",
+        "answer": "yes"
+      }
+    ],
+    "signature": {
+      "instructions": "Given patient information, predict the presence of heart disease. I can critically assess the provided trainee opinions.",
+      "fields": [
+        {
+          "prefix": "Age:",
+          "description": "Age in years"
+        },
+        {
+          "prefix": "Sex:",
+          "description": "Sex (male or female)"
+        },
+        {
+          "prefix": "Cp:",
+          "description": "Chest pain type (typical angina, atypical angina, non-anginal pain, asymptomatic)"
+        },
+        {
+          "prefix": "Trestbps:",
+          "description": "Resting blood pressure (in mm Hg on admission to the hospital)"
+        },
+        {
+          "prefix": "Chol:",
+          "description": "Serum cholestoral in mg/dl"
+        },
+        {
+          "prefix": "Fbs:",
+          "description": "Fasting blood sugar > 120 mg/dl (true or false)"
+        },
+        {
+          "prefix": "Restecg:",
+          "description": "Resting electrocardiographic results (normal, ST-T wave abnormality, left ventricular hypertrophy)"
+        },
+        {
+          "prefix": "Thalach:",
+          "description": "Maximum heart rate achieved"
+        },
+        {
+          "prefix": "Exang:",
+          "description": "Exercise induced angina (yes or no)"
+        },
+        {
+          "prefix": "Oldpeak:",
+          "description": "ST depression induced by exercise relative to rest"
+        },
+        {
+          "prefix": "Slope:",
+          "description": "The slope of the peak exercise ST segment (upsloping, flat, downsloping)"
+        },
+        {
+          "prefix": "Ca:",
+          "description": "Number of major vessels (0-3) colored by flourosopy"
+        },
+        {
+          "prefix": "Thal:",
+          "description": "Thalassemia (normal, fixed defect, reversible defect)"
+        },
+        {
+          "prefix": "Context:",
+          "description": "A list of opinions from trainee doctors."
+        },
+        {
+          "prefix": "Reasoning:",
+          "description": "A short plan for solving the task."
+        },
+        {
+          "prefix": "Answer:",
+          "description": "Does this patient have heart disease? Just yes or no."
+        }
+      ]
+    },
+    "lm": null
+  },
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.13",
+      "dspy": "3.5.0",
+      "cloudpickle": "3.1"
+    }
+  }
+}
